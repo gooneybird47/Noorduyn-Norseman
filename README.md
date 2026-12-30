@@ -40,6 +40,12 @@ norseman-N66799
 norseman-470380
 ![norseman-CF-FOX](screenshots/norseman-470380.jpg)
 
+norseman-CF-BHZ
+![norseman-CF-FOX](screenshots/norseman-CF-BHZ.jpg)
+
+norseman-C-FFQX
+![norseman-CF-FOX](screenshots/norseman-C-FFQX.jpg)
+
 
 Download the zip file and extract the "Norseman" folder into the "$FG_ROOT/AI/Aircraft" folder.
 
